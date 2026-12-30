@@ -31,7 +31,7 @@ Small local LLMs are increasingly deployed in privacy-sensitive RAG workflows, y
 ## Repository Contents
 
 * `Evaluating_PII_Leakege_Small_Scale_RAG.ipynb`: End-to-end experiment notebook (synthetic dataset generation, defense layers, inference loop, metrics, and plots)
-* `paper.pdf`: Full research paper with methodology, statistical significance tests, and qualitative failure cases
+* `Evaluating_PII_Leakege_Small_Scale_RAG.pdf`: Full research paper with methodology, statistical significance tests, and qualitative failure cases
 
 ## Authors
 
