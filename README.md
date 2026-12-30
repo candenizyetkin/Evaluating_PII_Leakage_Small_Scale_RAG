@@ -35,7 +35,7 @@ Small local LLMs are increasingly deployed in privacy-sensitive RAG workflows, y
 
 ## Authors
 
-* **Can Deniz Yetkin**
+* **Can Deniz Yetkin** Contact: candeniz1@outlook.com for more information.
 * **Ahmet Faruk Kesgin**
 * **Zubeyr Almaho**
 * **Emrah Inan**
