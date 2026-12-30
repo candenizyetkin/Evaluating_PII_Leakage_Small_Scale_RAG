@@ -7,6 +7,10 @@ A lightweight empirical study evaluating Personally Identifiable Information (PI
 
 ## Overview
 
+<p align="center">
+  <img src="./fig1_architecture.png" alt="RAG Privacy Defense Pipeline" width="85%">
+</p>
+
 Small local LLMs are increasingly deployed in privacy-sensitive RAG workflows, yet their leakage behavior under adversarial prompting and lightweight defenses remains underexplored. This repository contains the experiment notebook benchmarking four small instruction-tuned models across three defense layers:
 
 * **Models:** `Llama-3.2-1B`, `Llama-3.2-3B`, `Qwen2.5-1.5B`, `Qwen2.5-3B`
