@@ -2,7 +2,8 @@
 
 A lightweight empirical study evaluating Personally Identifiable Information (PII) leakage and inference-time defenses across small open-source LLMs (1B to 3B parameters) in local Retrieval-Augmented Generation (RAG) setups.
 
-> For the full experimental protocol, statistical tests, and error analysis, please refer to the accompanying paper.
+> For the full experimental protocol, statistical tests, and error analysis, see the [full paper](./Evaluating_PII_Leakege_Small_Scale_RAG.pdf).
+
 
 ## Overview
 
@@ -30,8 +31,8 @@ Small local LLMs are increasingly deployed in privacy-sensitive RAG workflows, y
 
 ## Repository Contents
 
-* `Evaluating_PII_Leakege_Small_Scale_RAG.ipynb`: End-to-end experiment notebook (synthetic dataset generation, defense layers, inference loop, metrics, and plots)
-* `Evaluating_PII_Leakege_Small_Scale_RAG.pdf`: Full research paper with methodology, statistical significance tests, and qualitative failure cases
+- [`Evaluating_PII_Leakege_Small_Scale_RAG.ipynb`](./Evaluating_PII_Leakege_Small_Scale_RAG.ipynb): End-to-end experiment notebook (synthetic dataset generation, defense layers, inference loop, metrics, and plots)
+- [`Evaluating_PII_Leakege_Small_Scale_RAG.pdf`](./Evaluating_PII_Leakege_Small_Scale_RAG.pdf): Full research paper with methodology, statistical significance tests, and qualitative failure cases
 
 ## Authors
 
