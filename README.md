@@ -45,4 +45,4 @@ Small local LLMs are increasingly deployed in privacy-sensitive RAG workflows, y
 * **Zubeyr Almaho**
 * **Emrah Inan**
 
-*Izmir Institute of Technology (IYTE), Department of Computer Engineering, CENG473.*
+*Izmir Institute of Technology (IYTE), Department of Computer Engineering*
